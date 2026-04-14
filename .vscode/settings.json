@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "brpci0aezbky3d3zjnwt-mysql.services.clever-cloud.com",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "test22",
+            "database": "brpci0aezbky3d3zjnwt",
+            "username": "usjgf16a6eea1wwl"
+        }
+    ]
+}
